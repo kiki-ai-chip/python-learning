@@ -21,7 +21,7 @@ computer_comprehensive_score=80
 math_score=80
 English_score=56
 politics_score=64
-total=computer_comprehensive_socre+math_score+English_score+politics_score
+total=computer_comprehensive_score+math_score+English_score+politics_score
 average=total/4
 
 print("姓名",name)
