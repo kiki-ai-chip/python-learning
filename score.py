@@ -17,7 +17,7 @@ print(len(a))
 print(f"{a},{b}")
 
 name="QIQI"
-computer_comprehensive_socre=80
+computer_comprehensive_score=80
 math_score=80
 English_score=56
 politics_score=64
